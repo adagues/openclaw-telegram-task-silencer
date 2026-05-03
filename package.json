@@ -1,0 +1,12 @@
+{
+  "name": "@local/telegram-task-silencer",
+  "version": "0.1.0",
+  "description": "Silences 'Background task done' messages on Telegram channel only.",
+  "type": "module",
+  "main": "index.js",
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}

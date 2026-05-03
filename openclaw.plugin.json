@@ -1,0 +1,9 @@
+{
+  "id": "telegram-task-silencer",
+  "name": "Telegram Task Notification Silencer",
+  "description": "Suppresses 'Background task done/failed/blocked/...' notifications on the Telegram channel only. Does not touch the task registry or ACP: it simply cancels the outbound Telegram message.",
+  "activation": {
+    "onStartup": true
+  },
+  "enabledByDefault": true
+}
