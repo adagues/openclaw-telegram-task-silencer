@@ -5,5 +5,10 @@
   "activation": {
     "onStartup": true
   },
-  "enabledByDefault": true
+  "enabledByDefault": true,
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
 }
